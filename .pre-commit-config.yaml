@@ -1228,6 +1228,7 @@ repos:
           - distro==1.7.0
           - jinja2==3.0.3
           - msgpack==1.0.3
+          - testppe-pkg==1.0.0
 
   - repo: https://github.com/saltstack/invoke-pre-commit
     rev: v1.9.0
